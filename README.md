@@ -12,11 +12,11 @@ Pawtastic is a basic Ruby on Rails web application designed to help dog owners k
 
 Before getting started, please make sure you have the following installed:
 
-- **Ruby** (version 3.4.3)
+- **Ruby** (version 3.4.12)
 - **Rails** (version 8.0.2)
 - **PostgreSQL** (or SQLite3 for local development)
 
-To check existing dependencies i.e. ruby 3.4.3:
+To check existing dependencies i.e. ruby 3.4.12:
 
 ```
 ruby -v
