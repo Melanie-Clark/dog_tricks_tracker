@@ -5,8 +5,11 @@
 
 Pawtastic is a basic Ruby on Rails web application designed to help dog owners keep track of their dogs tricks progress. 
 
+Originally developed alongside a Rails tutorial, the project was customised with my own design ideas and styling, using HTML and CSS to create a simple, user-friendly experience.
+
+**Status:** Completed learning project. No longer actively maintained.
+
 <img src="app/assets/images/readme_images/home_page.png" alt="Home page image" style="border: 2px"/>
-<img src="app/assets/images/readme_images/dashboard.png" alt="Dashboard image" style="border: 2px"/>
 
 ## Requirements
 
